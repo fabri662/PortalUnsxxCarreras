@@ -1,0 +1,32 @@
+PORTAL UNSXX
+============
+Abra index.html (en esta misma carpeta) en el navegador. Las tipografias necesitan internet; sin ella se usan fuentes del sistema. Los videos de Facebook tambien necesitan internet.
+
+ESTRUCTURA
+----------
+index.html                       <- PAGINA DE INICIO (abrir esta)
+css/styles.css                   <- estilos de todo el portal
+js/main.js                       <- menu, indice lateral y tabla del plan (compartido)
+img/                             <- solo imagenes comunes: escudo y fondo
+carreras/
+  litio/             index.html  plan.js  img/
+  biomedica/         index.html  plan.js  img/
+  medicina-nuclear/  index.html  plan.js  img/
+  fisioterapia/      index.html  plan.js  img/
+
+Cada carrera es independiente: su pagina (index.html), su plan de estudios (plan.js) y sus imagenes (img/). Para tocar una carrera, solo abra su carpeta.
+
+COMO CAMBIAR LO PENDIENTE
+-------------------------
+- Director, docentes, laboratorios: busque 'Por confirmar' dentro de carreras/<carrera>/index.html
+- Materias: edite carreras/<carrera>/plan.js
+
+VIDEOS DE ADMISION (Facebook)
+-----------------------------
+Estan en carreras/<carrera>/index.html, seccion 'Video de admision' (busque 'plugins/video.php').
+Para cambiar un video: reemplace el enlace en 'href=' (el iframe) y en el boton 'Ver en Facebook'.
+ - Litio:            https://www.facebook.com/share/v/151PMSSPGkZ/
+ - Biomedica:        https://www.facebook.com/share/r/18cVhKYnr3/
+ - Fisioterapia:     https://www.facebook.com/reel/2151325332443459
+ - Medicina Nuclear: sin videos
+Si Facebook no deja reproducir un video dentro de la pagina (depende de la privacidad del video), el boton 'Ver en Facebook' lo abre directamente.
